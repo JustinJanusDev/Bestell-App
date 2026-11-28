@@ -32,7 +32,9 @@ img {
 .head_area {
     height: 128px;
 
-    background-image: linear-gradient(to bottom, var(--header-background-top-color), var(--header-background-bottom-color));
+    background-color: var(--background-header-color);
+
+    box-shadow: 0 0 20px 0 rgb(0, 0, 0);
 
     > nav {
         display: flex;
@@ -48,6 +50,11 @@ img {
         padding-left: 64px;
         padding-right: 64px;
     }
+}
+
+
+.button_menu {
+    height: 20px;
 }
 
 
@@ -75,7 +82,7 @@ img {
 
 
     > h1, h2 {
-        color: var(--website-title-highlight-color);
+        color: var(--headline-font-color);
     }
 
 
@@ -90,15 +97,12 @@ img {
 
 
     p > a {
-        color: var(--footer-background-bottom-color);
+        color: var(--highlight-color);
 
         text-decoration: none;
 
 
         &:hover {
-            transform: scale(1.1);
-            text-shadow: var(--dish-title-box-color) 1px 0px 10px;
-            
             cursor: pointer;
         }
     }
@@ -107,7 +111,7 @@ img {
     p {
         font-size: clamp(16px, 2vw, 24px);
         
-        color: var(--dish-title-color);
+        color: var(--text-font-color);
         
         padding: 8px 0 16px 0;
     }
@@ -125,7 +129,7 @@ footer {
 
     height: 128px;
 
-    background-image: linear-gradient(to bottom, var(--footer-background-top-color), var(--footer-background-bottom-color));
+    background-color: var(--background-header-color);
 
     .footer_links {
         display: flex;
@@ -147,13 +151,17 @@ footer {
 
         text-decoration: none;
 
-        color: var(--website-color);
+        color: var(--main-font-color);
 
         > img {
             height: 20px;
             width: 20px;
 
             margin-right: 8px;
+        }
+
+        > span {
+            color: var(--highlight-color);
         }
     }
 }
