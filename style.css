@@ -1234,7 +1234,7 @@ footer {
 
 
     .basket_dish_body {
-        min-height: 250px;
+        min-height: 190px;
         height: auto;
 
         padding: 12px;
@@ -1331,6 +1331,15 @@ footer {
         height: auto;
     }
 
+
+    .basket_dish_body {
+        min-height: 250px;
+        height: auto;
+
+        padding: 10px;
+
+        gap: 16px;
+    }
 
     dialog {
         width: 280px;
