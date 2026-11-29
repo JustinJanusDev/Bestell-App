@@ -1228,14 +1228,14 @@ footer {
 
     .basket_dish_card {
         width: 100%;
-        min-height: 180px;
+        min-height: 120px;
         height: auto;
     }
 
 
     .basket_dish_body {
-        min-height: 190px;
-        height: auto;
+        min-height: 120px;
+        height: 120px;
 
         padding: 12px;
 
@@ -1292,6 +1292,8 @@ footer {
 
 
     dialog {
+        top: 350px;
+
         width: 350px;
         height: 300px;
 
@@ -1325,16 +1327,24 @@ footer {
     }
 
 
+    .basket_section .basket_area {
+        --basket-height: 90dvh;
+
+        height: var(--basket-height);
+        max-height: 90dvh;
+    }
+
+
     .basket_dish_card {
         width: 100%;
-        min-height: 250px;
+        min-height: 100px;
         height: auto;
     }
 
 
     .basket_dish_body {
-        min-height: 250px;
-        height: auto;
+        min-height: 100px;
+        height: 100px;
 
         padding: 10px;
 
@@ -1342,6 +1352,8 @@ footer {
     }
 
     dialog {
+        top: 180px;
+
         width: 280px;
         height: 300px;
 
@@ -1359,14 +1371,14 @@ footer {
 
     .basket_dish_card {
         width: 100%;
-        min-height: 250px;
+        min-height: 100px;
         height: auto;
     }
 
 
     .basket_dish_body {
-        min-height: 250px;
-        height: auto;
+        min-height: 100px;
+        height: 100px;
 
         padding: 10px;
 
@@ -1443,13 +1455,13 @@ footer {
 
     .basket_dish_card {
         width: 100%;
-        min-height: 350px;
+        min-height: 100px;
         height: auto;
     }
 
     .basket_dish_body {
-        min-height: 350px;
-        height: auto;
+        min-height: 100px;
+        height: 100px;
 
         padding: 6px;
 

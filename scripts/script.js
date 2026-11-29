@@ -308,9 +308,10 @@ function moveBasketResize(event, basketArea, resizeHandle) {
     const startY = Number(basketArea.dataset.startY);
     const startHeight = Number(basketArea.dataset.startHeight);
     const difference = startY - event.clientY;
+    const maxHeight = window.innerHeight * 0.9;
     const newHeight = Math.min(
         Math.max(startHeight + difference, 220),
-        window.innerHeight * 0.9
+        maxHeight
     );
 
     basketArea.style.setProperty('--basket-height', `${newHeight}px`);
