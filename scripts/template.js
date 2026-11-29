@@ -49,10 +49,10 @@ function moveToBasket(order) {
                         <img class='trash_can' src='./assets/icons/trash_can_unclicked.svg' alt='Delete Button'></img>
                     </button>
                     ` : `
-                    <button class='take_away_dishes' type='button' onclick='orderQuantityLower(${order.dishId})'> - </button>
+                    <button class='take_away_dishes' type='button' onclick='changeOrderQuantity(${order.dishId}, -1)'> - </button>
                     `}
                 <h3 class='quantity_number'> ${order.quantity} </h3>
-                <button class='add_dish_order' type='button' onclick='orderQuantityMore(${order.dishId})'> + </button>
+                <button class='add_dish_order' type='button' onclick='changeOrderQuantity(${order.dishId}, 1)'> + </button>
                 </div>
                 <div>
                     <p class='price_of_dish'> ${formatPrice(order.price * order.quantity)} </p>

@@ -135,16 +135,6 @@ function changeOrderQuantity(dishId, change) {
 }
 
 
-function orderQuantityMore(dishId) {
-    changeOrderQuantity(dishId, 1);
-}
-
-
-function orderQuantityLower(dishId) {
-    changeOrderQuantity(dishId, -1);
-}
-
-
 function updateBasketBadge() {
     const basketBadge = document.getElementById('basketBadge');
 
@@ -198,10 +188,7 @@ function renderBasket() {
     updateDishBadges();
     updateBasketBadge();
 
-    if(!basketContainer || !basketTotal) {
-        return;
-    }
-
+    if(!basketContainer || !basketTotal) { return; }
     if(basket.length === 0) {
         renderEmptyBasket(basketContainer, basketTotal);
         return;
@@ -234,19 +221,29 @@ function renderBasketItems(basketContainer) {
 
 
 function renderBasketTotal(basketTotal) {
-    let subtotal = 0;
+    const prices = calculateBasketPrices();
 
-    for(let i = 0; i < basket.length; i++) {
-        subtotal += basket[i].price * basket[i].quantity;
-    }
-
-    const taxRate = 0.19;
-    const tax = subtotal * taxRate;
-    const total = subtotal + tax;
-
-    basketTotal.innerHTML = basketSummary(subtotal, tax, total);
+    basketTotal.innerHTML = basketSummary(
+        prices.subtotal,
+        prices.tax,
+        prices.total
+    );
 }
 
+
+function calculateBasketPrices() {
+    const subtotal = basket.reduce(
+        (total, dish) => total + dish.price * dish.quantity, 0
+    );
+
+    const tax = subtotal * 0.19;
+
+    return {
+        subtotal,
+        tax,
+        total: subtotal + tax
+    };
+}
 
 //==================================================
 // Basket Mobile Menu
