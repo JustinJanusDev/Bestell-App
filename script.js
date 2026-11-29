@@ -7,9 +7,7 @@ function init() {
     renderCategory("burger", "sectionBurger");
     renderCategory("pizza", "sectionPizza");
     renderCategory("salad", "sectionSalad");
-
     iniBasketResize();
-
     renderBasket();
 }
 
@@ -94,26 +92,24 @@ function addMenuToBasket(dishId) {
 function updateDishBadges() {
     for (let category of websiteDishes) {
         for (let dish of category.dishes) {
-            
-            const order = basket.find(
-                item => item.dishId === dish.dishId
-            );
-            
-            const badge = document.getElementById(`orderBadge${dish.dishId}`);
 
-            if(!badge) {
-                continue;
-            }
-
-            if(order) {
-                badge.textContent = order.quantity;
-                badge.hidden = false;
-            } else {
-                badge.textContent = "";
-                badge.hidden = true;
-            }
+            updateSingleDishBadge(dish);
         }
     }
+}
+
+
+function updateSingleDishBadge(dish) {
+    const badge = document.getElementById(`orderBadge${dish.dishId}`);
+
+    if(!badge) {
+        return;
+    }
+
+    const order = basket.find(item => item.dishId === dish.dishId);
+
+    badge.textContent = order ? order.quantity : "";
+    badge.hidden = !order;
 }
 
 
@@ -151,23 +147,22 @@ function orderQuantityLower(dishId) {
 
 function updateBasketBadge() {
     const basketBadge = document.getElementById('basketBadge');
+
     if(!basketBadge) {
         return;
     }
 
-    let totalQuantity = 0;
-    for(let i = 0; i < basket.length; i++) {
-        totalQuantity += basket[i].quantity;
-    }
+    const totalQuantity = getTotalQuantity();
 
-    if(totalQuantity > 0) {
-        basketBadge.textContent = totalQuantity;
-        basketBadge.hidden = false;
-    } else {
-        basketBadge.textContent = "";
-        basketBadge.hidden = true;
-    }
+    basketBadge.textContent = totalQuantity || "";
+    basketBadge.hidden = totalQuantity === 0;
+}
 
+
+function getTotalQuantity() {
+    return basket.reduce(
+        (total, dish) => total + dish.quantity, 0
+    );
 }
 
 
