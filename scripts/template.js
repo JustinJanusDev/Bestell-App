@@ -7,7 +7,7 @@ function createDishCard(dish) {
     return `
     <article class='dish_card'>
         <section class='dish_card_body'>
-            <img class='dish_image' src='${dish.imageUrl}' alt='${dish.name}'>
+            <img class='dish_image' src='${dish.imageUrl}' alt='${dish.name}' loading='lazy' decoding='async'>
             <div class='dish_information'>
                 <h3>${dish.name}</h3>
                 <p>${dish.description}</p>
@@ -38,7 +38,7 @@ function moveToBasket(order) {
                 <h3>${order.quantity}x ${order.name}</h3>
                 ${order.quantity > 1 ? `
                     <button class='remove_dishes' type='button' onclick='deleteOrder(${order.dishId})'>
-                        <img class='trash_can' src='./assets/icons/trash_can_unclicked.svg' alt='Delete Button'></img>
+                        <img class='trash_can' src='./assets/icons/trash_can_unclicked.svg' alt='Delete Button' loading='lazy' decoding='async'></img>
                     </button>
                 ` : ""}
             </div>
