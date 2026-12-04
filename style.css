@@ -1228,6 +1228,14 @@ footer {
     }
 
 
+    .basket_section .basket_area {
+        .basket_information {
+            width: 103%;
+            padding: 18px;
+        }
+    }
+
+
     .basket_mobile_header {
         align-items: baseline;
     }
@@ -1267,10 +1275,10 @@ footer {
     .dish_name_delete_icon {
         width: 100%;
         
-        gap: 8px;
+        gap: 2px;
 
         > h3 {
-            font-size: 18px;
+            font-size: 16px;
         }
     }
 
@@ -1410,7 +1418,7 @@ footer {
     .dish_name_delete_icon {
         width: 100%;
         
-        gap: 4px;
+        gap: 0px;
 
         > h3 {
             font-size: 16px;
