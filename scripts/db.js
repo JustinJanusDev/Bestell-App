@@ -105,4 +105,4 @@ const websiteDishes = [
 ];
 
 
-const basket = [];
+let basket = [];
