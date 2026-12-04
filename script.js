@@ -275,6 +275,7 @@ function toggleBasket() {
     const isOpen = basketArea.classList.contains('open');
 
     basketButton.setAttribute('aria-expanded', isOpen);
+    document.body.classList.toggle('no-scroll', isOpen);
 }
 
 

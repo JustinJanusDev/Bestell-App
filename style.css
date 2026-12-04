@@ -838,6 +838,10 @@ footer {
 @media screen and (max-width: 1150px) {
     
 
+    .body.no-scroll {
+        overflow: hidden;
+    }
+
     .menu_section {
         display: flex;
         align-items: center;
@@ -956,6 +960,7 @@ footer {
         transition: transform 0.35s ease, visibility 0.35s ease;
 
         visibility: hidden;
+        overscroll-behavior: contain;
 
         & .basket_total .subtotal, & .basket_total .tax {
             > h3, span {
