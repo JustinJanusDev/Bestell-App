@@ -30,6 +30,16 @@ function createDishCard(dish) {
 //==================================================
 
 
+function renderEmptyBasket(basketContainer, basketTotal) {
+    basketContainer.innerHTML = `
+    <span> Nothing here yet. </span>
+    <span> Go ahead and choose something delicious! </span>
+    `;
+
+    basketTotal.innerHTML = "";
+}
+
+
 function moveToBasket(order) {
     return `
     <article class='basket_dish_card'>

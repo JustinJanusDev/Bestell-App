@@ -225,16 +225,6 @@ function renderBasket() {
 }
 
 
-function renderEmptyBasket(basketContainer, basketTotal) {
-    basketContainer.innerHTML = `
-    <span> Nothing here yet. </span>
-    <span> Go ahead and choose something delicious! </span>
-    `;
-
-    basketTotal.innerHTML = "";
-}
-
-
 function renderBasketItems(basketContainer) {
     let basketHTML = "";
 
