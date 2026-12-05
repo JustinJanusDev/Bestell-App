@@ -1237,7 +1237,10 @@ footer {
 
     .basket_section .basket_area {
         .basket_information {
-            width: 103%;
+            align-self: center;
+            
+            width: 106%;
+
             padding: 18px;
         }
     }
