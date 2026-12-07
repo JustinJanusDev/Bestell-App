@@ -277,6 +277,22 @@ header {
             overflow-y: auto;
             overflow-x: hidden;
         }
+
+
+        ::-webkit-scrollbar {
+                width: 8px;
+        }
+
+
+        ::-webkit-scrollbar-track {
+            background-color: var(--background-header-color);
+        }
+
+
+        ::-webkit-scrollbar-thumb {
+            background-color: var(--highlight-color);
+            border-radius: 24px;
+        }
         
 
         .basket_total {
@@ -1239,7 +1255,7 @@ footer {
         .basket_information {
             align-self: center;
             
-            width: 106%;
+            width: 110%;
 
             padding: 18px;
         }
