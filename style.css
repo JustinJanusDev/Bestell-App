@@ -288,6 +288,7 @@ header {
 
         ::-webkit-scrollbar-track {
             background-color: var(--background-header-color);
+            border-radius: 24px;
         }
 
 
