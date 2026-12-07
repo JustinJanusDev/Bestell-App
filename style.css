@@ -276,6 +276,8 @@ header {
 
             overflow-y: auto;
             overflow-x: hidden;
+
+            scrollbar-gutter: stable;
         }
 
 
@@ -555,6 +557,8 @@ header {
     min-height: 150px;
     width: 100%;
     min-width: 0;
+
+    flex-shrink: 0;
 
     border-radius: 24px;
 
