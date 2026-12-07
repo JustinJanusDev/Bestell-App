@@ -650,11 +650,20 @@ header {
     color: var(--text-font-color);
     background-color: var(--background-main-color);
 
-    padding: 14px 14px;
-
     height: 40px;
+    width: 40px;
 
     font-size: 20px;
+}
+
+
+.take_away_dishes {
+    padding: 14px 14px 16px 15px;
+}
+
+
+.add_dish_order {
+    padding: 14px 14px 16px 14px;
 }
 
 
@@ -1382,14 +1391,14 @@ footer {
 
     .basket_dish_card {
         width: 100%;
-        min-height: 100px;
+        min-height: 124px;
         height: auto;
     }
 
 
     .basket_dish_body {
         min-height: 100px;
-        height: 100px;
+        height: 130px;
 
         padding: 10px;
 
